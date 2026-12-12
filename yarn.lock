@@ -277,16 +277,16 @@ __metadata:
   linkType: hard
 
 "@fontsource/press-start-2p@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/press-start-2p@npm:5.3.0"
-  checksum: 10c0/019fae05e17f07e7eb67d03c28a939b756f00cc9dfe74ee395c70c1c3840802a72f698be056fd7a1aa0c3ce9f4cd70ecf07a211c2c8fb546acb9098c0c3cd3dd
+  version: 5.3.1
+  resolution: "@fontsource/press-start-2p@npm:5.3.1"
+  checksum: 10c0/2ba501a7c594d60c57cff1ad48f6357d5dbd1d79a58409ced24ea5b3bf9ca36e5c927e5ad6926ef1fb0b9147be61ad20acf4ac2b0d14104c820e47a169c6085e
   languageName: node
   linkType: hard
 
 "@fontsource/vt323@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/vt323@npm:5.3.0"
-  checksum: 10c0/da077218f7ffd513295fc641ed10f61325578596753ee21c2a50f868a6e5198aaebf8b8b49309c6703d805e8d267fc222786fc36ee224b7f91748eba6d3a0193
+  version: 5.3.1
+  resolution: "@fontsource/vt323@npm:5.3.1"
+  checksum: 10c0/3b234f32f6feb3178a6b18042910f57b0f9cdcd757357ec62ae4cd0911bf2ded9c038721069f20218a60f5cfd03246042a42f9a83c8564a4c8d172aec73b81c9
   languageName: node
   linkType: hard
 
